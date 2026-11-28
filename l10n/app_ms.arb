@@ -178,13 +178,13 @@
     "description": "Button text to get Discord support",
     "type": "text"
   },
-  "proxyUrlHint": "",
+  "proxyUrlHint": "Masukkan URL proksi",
   "@proxyUrlHint": {},
-  "dynamicColorText": "",
+  "dynamicColorText": "Warna dinamik",
   "@dynamicColorText": {
     "description": "Dynamic color settings label",
     "type": "text"
   },
-  "proxyText": "",
+  "proxyText": "Gunakan pelayan proksi",
   "@proxyText": {}
 }
