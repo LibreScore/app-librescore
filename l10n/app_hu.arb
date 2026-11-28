@@ -214,11 +214,11 @@
     "description": "Button text to get Discord support",
     "type": "text"
   },
-  "proxyUrlHint": "",
+  "proxyUrlHint": "Add meg a proxy URL-t",
   "@proxyUrlHint": {},
-  "proxyText": "",
+  "proxyText": "Proxyszerver használata",
   "@proxyText": {},
-  "dynamicColorText": "",
+  "dynamicColorText": "Dinamikus szín",
   "@dynamicColorText": {
     "description": "Dynamic color settings label",
     "type": "text"
