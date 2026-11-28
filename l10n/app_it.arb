@@ -12,7 +12,7 @@
     "description": "Searchbar search button tooltip",
     "type": "text"
   },
-  "homeTitle": "Casa",
+  "homeTitle": "Home",
   "@homeTitle": {
     "description": "Home navbar title",
     "type": "text"
@@ -22,203 +22,203 @@
     "description": "Privacy policy page title",
     "type": "text"
   },
-  "proxyUrlHint": "",
+  "proxyUrlHint": "Inserisci l'URL del proxy",
   "@proxyUrlHint": {},
-  "updateText": "",
+  "updateText": "Aggiorna",
   "@updateText": {
     "description": "Update button text",
     "type": "text"
   },
-  "serverError": "",
+  "serverError": "Errore del server",
   "@serverError": {
     "description": "Server error",
     "type": "text"
   },
-  "supportBtnText": "",
+  "supportBtnText": "Chiedi supporto",
   "@supportBtnText": {
     "description": "Button text to get Discord support",
     "type": "text"
   },
-  "dynamicColorText": "",
+  "dynamicColorText": "Colore dinamico",
   "@dynamicColorText": {
     "description": "Dynamic color settings label",
     "type": "text"
   },
-  "updateLatestText": "",
+  "updateLatestText": "Nessun nuovo aggiornamento",
   "@updateLatestText": {
     "description": "No new updates text",
     "type": "text"
   },
-  "downloadFolderHint": "",
+  "downloadFolderHint": "Inserisci la cartella di download",
   "@downloadFolderHint": {
     "description": "Download folder hint message",
     "type": "text"
   },
-  "fileAccessError": "",
+  "fileAccessError": "Accesso al file negato",
   "@fileAccessError": {
     "description": "File access denied error",
     "type": "text"
   },
-  "fileOpenError": "",
+  "fileOpenError": "Nessun programma associato per aprire questo file",
   "@fileOpenError": {
     "description": "No program registered to open this file error",
     "type": "text"
   },
-  "librescoreServer": "",
+  "librescoreServer": "Server LibreScore",
   "@librescoreServer": {
     "description": "LibreScore Server name",
     "type": "text"
   },
-  "serverText": "",
+  "serverText": "Server",
   "@serverText": {
     "description": "Server settings label",
     "type": "text"
   },
-  "onText": "",
+  "onText": "Attivo",
   "@onText": {
     "description": "On option text",
     "type": "text"
   },
-  "aboutTitle": "",
+  "aboutTitle": "Informazioni",
   "@aboutTitle": {
     "description": "About page title",
     "type": "text"
   },
-  "versionText": "",
+  "versionText": "Versione",
   "@versionText": {
     "description": "Version label text",
     "type": "text"
   },
-  "licensesText": "",
+  "licensesText": "Licenze",
   "@licensesText": {
     "description": "Licenses label text",
     "type": "text"
   },
-  "privacyPolicyText": "",
+  "privacyPolicyText": "Informativa sulla privacy",
   "@privacyPolicyText": {
     "description": "Privacy policy label text",
     "type": "text"
   },
-  "contactText": "",
+  "contactText": "Contatti",
   "@contactText": {
     "description": "Contact label text",
     "type": "text"
   },
-  "settingsTitle": "",
+  "settingsTitle": "Impostazioni",
   "@settingsTitle": {
     "description": "Settings page title",
     "type": "text"
   },
-  "downloadFolderText": "",
+  "downloadFolderText": "Cartella di download",
   "@downloadFolderText": {
     "description": "Download folder settings label",
     "type": "text"
   },
-  "themeText": "",
+  "themeText": "Tema",
   "@themeText": {
     "description": "Theme settings label",
     "type": "text"
   },
-  "aboutText": "",
+  "aboutText": "Informazioni",
   "@aboutText": {
     "description": "About button text",
     "type": "text"
   },
-  "searchError": "",
+  "searchError": "Inserisci un termine di ricerca",
   "@searchError": {
     "description": "Searchbar error",
     "type": "text"
   },
-  "searchHint": "",
+  "searchHint": "Cerca su MuseScore",
   "@searchHint": {
     "description": "Searchbar hint message",
     "type": "text"
   },
-  "searchClearTip": "",
+  "searchClearTip": "Cancella",
   "@searchClearTip": {
     "description": "Searchbar clear button tooltip",
     "type": "text"
   },
-  "downloadsTitle": "",
+  "downloadsTitle": "Download",
   "@downloadsTitle": {
     "description": "Downloads navbar title",
     "type": "text"
   },
-  "languageText": "",
+  "languageText": "Lingua",
   "@languageText": {
     "description": "Language settings label",
     "type": "text"
   },
-  "systemText": "",
+  "systemText": "Sistema",
   "@systemText": {
     "description": "System theme option text",
     "type": "text"
   },
-  "lightText": "",
+  "lightText": "Chiaro",
   "@lightText": {
     "description": "Light theme option text",
     "type": "text"
   },
-  "darkText": "",
+  "darkText": "Scuro",
   "@darkText": {
     "description": "Dark theme option text",
     "type": "text"
   },
-  "noResultsError": "",
+  "noResultsError": "Nessun risultato",
   "@noResultsError": {
     "description": "No results search page error",
     "type": "text"
   },
-  "updateCheckError": "",
+  "updateCheckError": "Impossibile verificare la presenza di aggiornamenti",
   "@updateCheckError": {
     "description": "Update check error",
     "type": "text"
   },
-  "updateAvailableText": "",
+  "updateAvailableText": "Aggiornamento disponibile",
   "@updateAvailableText": {
     "description": "Update available text",
     "type": "text"
   },
-  "noDownloadsError": "",
+  "noDownloadsError": "Nessun download",
   "@noDownloadsError": {
     "description": "No downloads downloads page error",
     "type": "text"
   },
-  "networkError": "",
+  "networkError": "Errore di rete",
   "@networkError": {
     "description": "Network error",
     "type": "text"
   },
-  "downloadingTitle": "",
+  "downloadingTitle": "Download in corso",
   "@downloadingTitle": {
     "description": "Downloading title",
     "type": "text"
   },
-  "loadingTitle": "",
+  "loadingTitle": "Caricamento",
   "@loadingTitle": {
     "description": "Loading title",
     "type": "text"
   },
-  "cancelText": "",
+  "cancelText": "Annulla",
   "@cancelText": {
     "description": "Cancel button text",
     "type": "text"
   },
-  "offText": "",
+  "offText": "Disattivo",
   "@offText": {
     "description": "Off option text",
     "type": "text"
   },
-  "ignoreText": "",
+  "ignoreText": "Ignora",
   "@ignoreText": {
     "description": "Ignore button text",
     "type": "text"
   },
-  "okText": "",
+  "okText": "OK",
   "@okText": {
     "description": "OK button text",
     "type": "text"
   },
-  "proxyText": "",
+  "proxyText": "Usa un server proxy",
   "@proxyText": {}
 }
