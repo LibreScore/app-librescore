@@ -1,0 +1,4 @@
+*.AppImage
+*.AppImage.sha256
+squashfs-root*/
+lib_bak/
